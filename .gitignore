@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+results/paper_state*.json
+results/paper_state*_fills.csv
