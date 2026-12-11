@@ -6,7 +6,7 @@ A modular Python framework to **backtest, risk-control, validate and paper-trade
 before any real capital is at risk. Fully offline by default (synthetic market generator), with CSV and
 Yahoo Finance data support.
 
-**Live demo:** https://claude.ai/artifact/S82XHXXSqcSHJ5BEJKJF2g
+
 
 ![risk-managed backtest](results/sma_risk_managed.png)
 
